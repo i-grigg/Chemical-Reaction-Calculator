@@ -7,7 +7,7 @@ from math import gcd
 from functools import reduce
 from typing import Dict, List, Tuple
 
-
+set_website_style("latex")
 '''
 ATOMIC WEIGHTS
 '''
